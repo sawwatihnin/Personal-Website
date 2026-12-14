@@ -1587,9 +1587,14 @@ nav {
 .press-logo-innovate>span { font: 400 clamp(14px,1.3vw,20px)/1.2 Georgia,serif; color: #245a7b; text-transform: uppercase; letter-spacing: .02em; }
 .press-group-heading { margin: 42px 0 24px; font: 400 clamp(1.7rem,2.7vw,2.5rem)/1.3 var(--font-display); letter-spacing: -.02em; }
 .press-latest-heading { margin-top: 18px; }
-.press-latest-grid { margin-bottom: 28px; }
+.press-latest-grid { grid-template-columns: minmax(0,1fr); margin-bottom: 28px; }
+.press-upcoming-line { margin: 0 0 34px; color: #392342; font: 400 15px/1.7 var(--font-body); }
+.press-latest-grid .press-iw { flex-direction: row; align-items: stretch; gap: 32px; }
+.press-latest-grid .press-logo-iw { flex: 0 0 44%; width: 44%; max-width: 520px; height: auto; min-height: 0; align-self: flex-start; margin: 0; padding: 0; border: 0; }
+.press-recognition-grid.press-latest-grid .press-logo-iw img { display: block; width: 100%; height: auto; max-width: none; max-height: none; border-radius: 12px; object-fit: contain; }
+.press-iw-featured em { color: #d4499a; font-size: 1.12em; }
+.press-iw-quote { margin: 22px 0 0; color: #4f3a55; font: italic 400 clamp(15px,1.5vw,19px)/1.75 var(--font-body); }
 .press-recognition-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
-.press-upcoming-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .press-recognition-grid .press-card { flex-direction: column; align-items: stretch; gap: 22px; padding: 29px; }
 .press-recognition-grid .press-logo { width: 100%; height: 86px; min-height: 0; border: 0; padding: 0; justify-content: flex-start; }
 .press-recognition-grid .press-logo img { max-height: 80px; width: auto; max-width: 180px; object-position: left center; }
@@ -1598,11 +1603,8 @@ nav {
 .press-logo-aol img { filter: invert(15%) sepia(70%) saturate(2500%) hue-rotate(260deg); }
 .press-logo-inventions>span { font: 600 clamp(20px,2.2vw,32px)/1.1 var(--font-body); letter-spacing: .06em; color: #111; }
 .press-logo-iw>span { color: #d4499a; font: 600 clamp(34px,4vw,52px)/1 Georgia,serif; letter-spacing: .06em; }
-.press-logo-upcoming>span { color: #785c86; font: 600 20px/1 var(--font-body); letter-spacing: .12em; }
-.press-upcoming .press-description { font-weight: 600; }
 .insider-slash { color: #1265e9; font-weight: 700; margin-left: 5px; }
 @media(max-width:1000px) {
-  .press-upcoming-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .press-card { padding: 24px; gap: 20px; }
   .press-logo { padding-right: 20px; }
   .press-editorial-grid>.press-card:not(.press-businessinsider) { flex-direction: column; align-items: stretch; }
@@ -1616,6 +1618,8 @@ nav {
 @media(max-width:650px) {
   .press-editorial-grid,.press-recognition-grid { grid-template-columns: 1fr; gap: 20px; }
   .press-card,.press-businessinsider { flex-direction: column; align-items: stretch; gap: 22px; padding: 24px; border-radius: 16px; }
+  .press-latest-grid .press-iw { flex-direction: column; }
+  .press-latest-grid .press-logo-iw { flex: 0 0 auto; width: min(100%,420px); max-width: 420px; height: auto; align-self: center; }
   .press-logo,.press-logo-businessinsider { width: 100%; min-height: 0; height: 100px; border: 0; border-bottom: 1px solid #d8c8d7; padding: 0 0 20px; justify-content: flex-start; }
   .press-logo-businessinsider img { max-width: 230px; max-height: 80px; }
   .press-description,.press-businessinsider .press-description { font: 400 16px/1.8 var(--font-body); }
