@@ -1588,7 +1588,7 @@ nav {
 .press-group-heading { margin: 42px 0 24px; font: 400 clamp(1.7rem,2.7vw,2.5rem)/1.3 var(--font-display); letter-spacing: -.02em; }
 .press-latest-heading { margin-top: 18px; }
 .press-latest-grid { grid-template-columns: minmax(0,1fr); margin-bottom: 28px; }
-.press-upcoming-line { margin: 0 0 34px; color: #392342; font: 400 15px/1.7 var(--font-body); }
+.speaking-upcoming-line { margin: 20px 0 0; color: #392342; font: 400 15px/1.7 var(--font-body); }
 .press-latest-grid .press-iw { flex-direction: row; align-items: stretch; gap: 32px; }
 .press-latest-grid .press-logo-iw { flex: 0 0 44%; width: 44%; max-width: 520px; height: auto; min-height: 0; align-self: flex-start; margin: 0; padding: 0; border: 0; }
 .press-recognition-grid.press-latest-grid .press-logo-iw img { display: block; width: 100%; height: auto; max-width: none; max-height: none; border-radius: 12px; object-fit: contain; }
@@ -1911,7 +1911,6 @@ main section { scroll-margin-top: 156px; }
 .recruiting-projects .recruiting-card > .project-actions { padding: 0 24px 24px; }
 .recruiting-projects .stack-tags { margin-top: auto; padding-top: 20px; }
 .recruiting-projects .supporting-projects { margin-top: 24px; }
-.recruiting-projects .project-status-badge { display: inline-block; align-self: flex-start; max-width: 100%; padding: 5px 9px; margin-bottom: 14px; border: 1px solid #d8c8d7; border-radius: 6px; background: #f4edf3; color: #563c60; font: 500 12px/1.5 var(--font-body); }
 
 .recruiting-projects .project-case-study { margin-top: 20px; border-top: 1px solid #d8c8d7; padding-top: 14px; }
 .recruiting-projects .project-case-study summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font: 600 15px var(--font-body); color: #392342; text-decoration: underline; text-underline-offset: 4px; }
