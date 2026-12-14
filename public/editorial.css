@@ -1589,8 +1589,11 @@ nav {
 .press-latest-heading { margin-top: 18px; }
 .press-latest-grid { grid-template-columns: minmax(0,1fr); margin-bottom: 28px; }
 .speaking-upcoming-line { margin: 20px 0 0; color: #392342; font: 400 15px/1.7 var(--font-body); }
-.press-latest-grid .press-iw { flex-direction: row; align-items: stretch; gap: 32px; }
-.press-latest-grid .press-logo-iw { flex: 0 0 44%; width: 44%; max-width: 520px; height: auto; min-height: 0; align-self: flex-start; margin: 0; padding: 0; border: 0; }
+.press-recognition-grid.press-latest-grid { grid-template-columns: minmax(0,1fr); }
+.press-recognition-grid.press-latest-grid .press-iw { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: center; gap: 32px; }
+.press-recognition-grid.press-latest-grid .press-logo-iw { width: 100%; max-width: none; height: auto; min-height: 0; align-self: center; margin: 0; padding: 0; border: 0; }
+.press-latest-grid .press-content { gap: 0; }
+.press-latest-grid .press-description { flex: 0 0 auto; }
 .press-recognition-grid.press-latest-grid .press-logo-iw img { display: block; width: 100%; height: auto; max-width: none; max-height: none; border-radius: 12px; object-fit: contain; }
 .press-iw-featured em { color: #d4499a; font-size: 1.12em; }
 .press-iw-quote { margin: 22px 0 0; color: #4f3a55; font: italic 400 clamp(15px,1.5vw,19px)/1.75 var(--font-body); }
@@ -1618,8 +1621,8 @@ nav {
 @media(max-width:650px) {
   .press-editorial-grid,.press-recognition-grid { grid-template-columns: 1fr; gap: 20px; }
   .press-card,.press-businessinsider { flex-direction: column; align-items: stretch; gap: 22px; padding: 24px; border-radius: 16px; }
-  .press-latest-grid .press-iw { flex-direction: column; }
-  .press-latest-grid .press-logo-iw { flex: 0 0 auto; width: min(100%,420px); max-width: 420px; height: auto; align-self: center; }
+  .press-recognition-grid.press-latest-grid .press-iw { grid-template-columns: minmax(0,1fr); gap: 22px; }
+  .press-recognition-grid.press-latest-grid .press-logo-iw { width: 100%; max-width: none; height: auto; }
   .press-logo,.press-logo-businessinsider { width: 100%; min-height: 0; height: 100px; border: 0; border-bottom: 1px solid #d8c8d7; padding: 0 0 20px; justify-content: flex-start; }
   .press-logo-businessinsider img { max-width: 230px; max-height: 80px; }
   .press-description,.press-businessinsider .press-description { font: 400 16px/1.8 var(--font-body); }
@@ -2006,7 +2009,7 @@ main section { scroll-margin-top: 20px; }
 }
 @media(prefers-reduced-motion:reduce) { .featured-scroll { overflow-x: auto; scrollbar-width: thin; } .featured-track { animation: none; } .featured-scroll::-webkit-scrollbar { display: block; height: 4px; } }
 @media(min-width:651px) {
-  .featured-track { flex: 0 0 100%; min-width: 100%; justify-content: space-around; gap: 18px; padding-inline: 10px; }
+  .featured-track { flex: 0 0 auto; min-width: max-content; justify-content: flex-start; gap: 27px; padding-inline: 14px 13px; }
 }
 
 /* A restrained sunset, rose and berry accent palette. */
